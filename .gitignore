@@ -1,0 +1,31 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Potentially sensitive local data and database exports
+/src/data/mockData.ts
+/backups/
+/database-dumps/
+*.dump
+*.backup
+*.sql.gz
+
+# Private keys and credential exports
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+credentials.json
+credentials.*.json
+service-account*.json
+*-service-account*.json

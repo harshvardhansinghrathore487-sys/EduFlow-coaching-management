@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+.auth-mesh, .workspace-mesh {
+  background-color: #f5f6ff;
+  background-image: radial-gradient(ellipse at 10% 10%, #dfe6ff 0, transparent 42%), radial-gradient(ellipse at 95% 35%, #f0e3ff 0, transparent 40%), radial-gradient(ellipse at 45% 100%, #e0f3f5 0, transparent 38%);
+}
+.brand-mesh {
+  background-color: #3730a3;
+  background-image: radial-gradient(ellipse at 15% 20%, #6366f1 0, transparent 48%), radial-gradient(ellipse at 90% 70%, #9333ea 0, transparent 45%), linear-gradient(145deg, #312e81, #4338ca 55%, #581c87);
+  background-size: 130% 130%;
+  animation: mesh-drift 14s ease-in-out infinite alternate;
+}
+.ui-shimmer {
+  background: linear-gradient(100deg, #e2e8f0 25%, #f8fafc 45%, #e2e8f0 65%);
+  background-size: 220% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+.loading-skeleton { position: relative; overflow: hidden; color: transparent !important; }
+.loading-skeleton::before {
+  content: '';
+  display: block;
+  width: min(100%, 20rem);
+  height: 1.1rem;
+  margin: .4rem auto;
+  border-radius: .5rem;
+  background: linear-gradient(100deg, #cbd5e1 25%, #f8fafc 45%, #cbd5e1 65%);
+  background-size: 220% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+@keyframes mesh-drift { to { background-position: 100% 80%; } }
+@keyframes shimmer { to { background-position: -220% 0; } }
+.public-page .brand-mesh { background-size: 160% 160%; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}

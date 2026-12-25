@@ -1,0 +1,7 @@
+{
+  "name": "EduFlow — Coaching Institute Management System",
+  "description": "Premier coaching institute for Classes 6 to 10 providing conceptual clarity, expert faculty, and structured academic mentorship in Mathematics, Science, English, and Social Science.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
